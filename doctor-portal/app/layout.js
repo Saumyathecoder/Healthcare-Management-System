@@ -1,21 +1,13 @@
-import { Inter } from "next/font/google"
-import "./globals.css"
-import { Toaster } from "@/components/ui/toaster"
-
-const inter = Inter({ subsets: ["latin"] })
-
+import "@fontsource-variable/inter/index.css";
+import "../../shared/ui/style.css";
 export const metadata = {
-  title: "Doctor Dashboard",
-  description: "Doctor Dashboard Application",
-}
-
-export default function RootLayout({ children }) {
+  title: "CareBridge | Doctor portal",
+  description: "Appointments, consultations and medical records",
+};
+export default function Layout({ children }) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
-        {children}
-        <Toaster />
-      </body>
+    <html lang="en">
+      <body>{children}</body>
     </html>
-  )
+  );
 }
