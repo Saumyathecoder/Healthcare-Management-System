@@ -1,6 +1,6 @@
 # How CareBridge works
 
-Use this guide to follow a visit from the first click to the stored record, then make a change and verify it. The fastest way to understand the project is to explore one booking in the [interactive demo](https://carebridge-saumya.carefreerabbit128.chatgpt.site) and follow the same steps in the connected apps.
+Use this guide to follow a visit from the first click to the stored record, then make a change and verify it. The fastest way to understand the project is to explore one booking in the [interactive demo](https://saumyathecoder.github.io/Healthcare-Management-System/) and follow the same steps in the connected apps.
 
 ## 1. Two portals, one workflow
 
@@ -190,9 +190,13 @@ The last test needs the optional Python dependencies. It mocks the provider and 
 
 The test suite exercises date boundaries, duplicate accounts, approval, login, profile updates, slot conflicts, rescheduling, cancellation, unauthorized reads, messages, report sharing, completion, prescribing, removal and logout. GitHub Actions repeats these checks with a MongoDB service.
 
-### Publish the demo
+### Publish the demo on GitHub Pages
 
-Run `npm run demo` and serve the contents of `dist/` on a static HTTPS host. The output uses relative assets and hash routes, so a project subdirectory works. Only the generated site files should be published. Changes persist in this browser's storage under `carebridge-sample-v1`. Reset restores sample data relative to today's date. The site has no shared database and edits in one visitor's browser never reach other visitors.
+GitHub Pages publishes the root of the `gh-pages` branch. The application source stays on `main`. Each release uses only the contents of a clean `dist/` build, including `.nojekyll`, the site icon and the font license. Relative asset paths and hash routes work under the repository subdirectory.
+
+To publish a new version, run `npm ci`, `npm test` and `npm run demo` in a clean checkout of `main`. In a separate checkout of `gh-pages`, replace the previous generated site files with the new build output. Review the diff, commit and push to `gh-pages`. Verify the **pages build and deployment** run in GitHub Actions. Pushing application changes to `main` alone leaves the live demo unchanged.
+
+Changes persist in this browser's storage under `carebridge-sample-v1`. Reset restores sample data relative to today's date. The site has no shared database and edits in one visitor's browser never reach other visitors. Changing the host starts a fresh demo in the browser.
 
 ### Run the connected version
 

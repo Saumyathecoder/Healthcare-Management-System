@@ -34,3 +34,5 @@ await copyFile(
   "node_modules/@fontsource-variable/inter/LICENSE",
   "dist/FONT-LICENSE.txt",
 );
+await copyFile("demo/icon.svg", "dist/icon.svg");
+await writeFile("dist/.nojekyll", "");

@@ -2,9 +2,9 @@
 
 A patient requests a visit, a doctor confirms a time, and both can follow the same appointment through consultation, messages, reports and prescriptions. Two Next.js portals share the interface, booking rules and database. A clinic administrator reviews doctor registrations.
 
-**[Explore the live demo](https://carebridge-saumya.carefreerabbit128.chatgpt.site)** · [Read the project guide](PROJECT_GUIDE.md)
+**[Explore the live demo](https://saumyathecoder.github.io/Healthcare-Management-System/)** · [Read the project guide](PROJECT_GUIDE.md)
 
-> **Demo only.** Use fictional details and sample documents. The demo runs in your browser with sample accounts. Video calls are simulated. Use **Reset demo** to clear your edits. The connected apps require sign-in, signed JWT sessions and your own MongoDB database.
+> **Demo only.** Use fictional details and sample documents. GitHub Pages serves the demo. It runs in your browser with sample accounts. Video calls are simulated. Use **Reset demo** to clear your edits. The connected apps require sign-in, signed JWT sessions and your own MongoDB database.
 
 ## Try a complete visit
 
